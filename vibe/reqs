@@ -1,0 +1,35 @@
+api service to scan arbitrary data 
+1. ssn
+2. credit card 
+3. email
+
+as informative to client as possible
+
+
+POST /api/v1/flagdata
+
+req body: 
+
+{
+    "content" : string
+}
+
+
+response body:
+
+{
+    "flags": {
+        "email" : {
+            offsets: ["100-120", "130-140"],
+            text: [strings]
+        }
+        "cc": {
+            offsets:
+            text:
+        },
+        "ssn" : {
+            offsets:
+            text:
+        }
+    }
+}
